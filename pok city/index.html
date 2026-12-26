@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Christmas Gift Thief</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="game-wrap">
+    <canvas id="game"></canvas>
+    <div id="hud">
+      <div class="brand">🎄 CHRISTMAS GIFT THIEF</div>
+      <div class="stats">
+        <span id="gift-count">🎁 ของขวัญ: 0/5</span>
+        <span id="health">💫 พลัง: 3</span>
+        <span id="objective">ภารกิจ: เก็บของขวัญ 5 ชิ้น</span>
+      </div>
+      <div id="message">เก็บของขวัญเพื่อสร้างอาวุธ แล้วช่วยซานต้าตัวจริง!</div>
+    </div>
+    <div id="start-screen" class="overlay">
+      <div class="panel">
+        <p class="eyebrow">A PIXEL 3D CHRISTMAS ADVENTURE</p>
+        <h1>Christmas<br><span>Gift Thief</span></h1>
+        <p>ซานต้าที่เดินแจกของขวัญในเมืองไม่ใช่ตัวจริง! เขาคือปีศาจที่ซ่อนสิ่งชั่วร้ายไว้ในกล่องของขวัญ เก็บกล่องเหล่านั้นมาสร้างอาวุธ เปิดทางช่วยซานต้าตัวจริง และหนีให้พ้นจากปีศาจ</p>
+        <div class="controls">
+          <span><b>W A S D</b> เดิน</span><span><b>SPACE</b> กระโดด</span>
+          <span><b>E</b> เก็บของขวัญ</span><span><b>คลิก / F</b> ปากล่องของขวัญ</span>
+        </div>
+        <button id="start-btn">เริ่มการผจญภัย</button>
+        <small>แนะนำให้เล่นบนคอมพิวเตอร์ด้วยคีย์บอร์ด</small>
+      </div>
+    </div>
+    <div id="end-screen" class="overlay hidden">
+      <div class="panel">
+        <p class="eyebrow">THE NIGHT IS SAVED</p>
+        <h1 id="end-title">สำเร็จ!</h1>
+        <p id="end-text"></p>
+        <button id="restart-btn">เล่นอีกครั้ง</button>
+      </div>
+    </div>
+    <div id="roof-banner" class="hidden">🏃 มินิเกมหนีบนหลังคา! วิ่งไปยังปล่องไฟสีทอง</div>
+  </div>
+  <script type="module" src="game.js"></script>
+</body>
+</html>

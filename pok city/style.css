@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Kanit:wght@400;600;800&display=swap');
+:root { color-scheme: dark; font-family: 'Kanit', system-ui, sans-serif; }
+* { box-sizing: border-box; }
+html, body { margin: 0; width: 100%; height: 100%; overflow: hidden; background: #071321; }
+#game-wrap { position: relative; width: 100%; height: 100%; }
+canvas { display: block; width: 100%; height: 100%; }
+#hud { position: absolute; inset: 16px 18px auto; display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: center; justify-content: space-between; pointer-events: none; text-shadow: 0 2px 5px #001; }
+.brand { font-weight: 800; letter-spacing: 1px; color: #fff2c7; }
+.stats { display: flex; flex-wrap: wrap; gap: 8px; }
+.stats span { padding: 7px 12px; border: 1px solid #ffffff35; border-radius: 10px; background: #071321bb; font-size: 14px; }
+#message { width: 100%; text-align: center; color: #ffe8a6; font-size: 14px; }
+.overlay { position: absolute; inset: 0; display: grid; place-items: center; padding: 20px; background: linear-gradient(#06101acc,#06101de8); }
+.hidden { display: none !important; }
+.panel { width: min(620px, 95vw); padding: 30px; border: 2px solid #f5c66a; border-radius: 18px; background: linear-gradient(145deg,#18364a,#102333); box-shadow: 0 18px 70px #0009; text-align: center; }
+.eyebrow { color: #f5c66a; letter-spacing: 2px; font-size: 11px; font-weight: 800; }
+h1 { margin: 8px 0 14px; font-size: clamp(38px, 8vw, 64px); line-height: .98; color: #fff; }
+h1 span { color: #ff6c5f; }
+.panel p:not(.eyebrow) { line-height: 1.7; color: #dceaf0; }
+.controls { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 20px 0; text-align: left; }
+.controls span { background: #ffffff12; border-radius: 8px; padding: 8px; font-size: 13px; }
+.controls b { color: #ffd27a; }
+button { border: 0; border-radius: 10px; padding: 12px 25px; color: #17202b; background: #ffd16f; font: 800 17px 'Kanit',sans-serif; cursor: pointer; box-shadow: 0 5px 0 #b47c35; }
+button:hover { filter: brightness(1.08); transform: translateY(-1px); }
+small { display: block; margin-top: 17px; color: #9eb3c0; }
+#roof-banner { position: absolute; top: 95px; left: 50%; transform: translateX(-50%); padding: 9px 16px; border-radius: 10px; background: #a83232e8; color: white; font-weight: 800; white-space: nowrap; }
+@media (max-width: 600px) { #hud { inset: 8px; } .stats span { font-size: 11px; padding: 5px 7px; } .controls { grid-template-columns: 1fr; } .panel { padding: 20px; } }
